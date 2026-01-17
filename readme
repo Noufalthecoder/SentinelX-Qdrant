@@ -1,1 +1,6 @@
 Stop-Process -Id (Get-NetTCPConnection -LocalPort 8080).OwningProcess -Force -ErrorAction SilentlyContinue; go run main.go
+
+runthis to execute: 👇👇
+go mod tidy: This is the most common command. It scans the code, downloads any missing packages, and removes any that are no longer used.
+go mod download: This simply downloads all the modules listed in go.mod to their local machine's cache.
+go run main.go

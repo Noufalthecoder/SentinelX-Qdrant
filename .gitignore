@@ -1,0 +1,31 @@
+# --- Go Gin Specifics ---
+.env
+tmp/
+vendor/
+bin/
+
+# --- Go Binaries and Tests ---
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
+*.coverprofile
+profile.cov
+
+# --- Go Workspaces ---
+go.work
+go.work.sum
+
+# --- IDEs and Editors ---
+.idea/
+.vscode/
+*.swp
+*.iml
+
+# --- Operating Systems ---
+.DS_Store
+Thumbs.db
